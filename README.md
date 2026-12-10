@@ -121,6 +121,7 @@ Inspired by the [awesome](https://awesome.re) list. Feel free to improve this li
 - [@badisi/wdio-harness](https://github.com/Badisi/wdio-harness) - WebdriverIO support for Angular component test harnesses.
 - [@rbnx/webdriverio](https://github.com/Roozenboom/rbnx/tree/main/packages/webdriverio) - Nx plugin that adds WebdriverIO support to a Nx workspace.
 - [@rahularanger/WTicks](https://github.com/RahulARanger/WTicks) - A tool for exporting Selenium `.side` files into a WebdriverIO script.
+- [Delta-QA Vision](https://github.com/delta-qa-com/delta-qa-vision/tree/main/js) - Visual regression checks: the Delta-QA service compares each checked page with the test's baseline. Apache-2.0 SDK; requires a Delta-QA account (free plan available).
 
 ## Research & Training
 
