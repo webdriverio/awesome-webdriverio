@@ -85,7 +85,7 @@ Inspired by the [awesome](https://awesome.re) list. Feel free to improve this li
 - [Docker](https://github.com/stsvilik/wdio-docker-service) - Helps run functional/integration tests against/using containerized applications.
 - [WireMock](https://github.com/erwinheitzman/wdio-wiremock-service) - Run WireMock seamlessly when running tests.
 - [Slack](https://github.com/carmenmitru/wdio-slack-service) - Send test results as a slack notification/message to channels.
-- [LambdaTest](https://github.com/LambdaTest/wdio-lambdatest-service) - Manage tunnel and job metadata for LambdaTest users.
+- [TestMu AI (formerly LambdaTest)](https://github.com/LambdaTest/wdio-lambdatest-service) - Manage tunnel and job metadata for TestMu AI users.
 - [Image Comparison (Visual Regression Testing)](https://github.com/wswebcreation/wdio-image-comparison-service) - Image comparison and visual regression testing.
 - [Ng-apimock](https://github.com/ng-apimock/webdriverio-plugin) - Service used by @ng-apimock/core.
 - [Novus Visual Regression](https://github.com/Jnegrier/wdio-novus-visual-regression-service) - Visual regression testing.
@@ -99,6 +99,7 @@ Inspired by the [awesome](https://awesome.re) list. Feel free to improve this li
 - [Auto-detect missing imports w/eslint](https://github.com/jamesmortensen/wdio-eslinter-service) - Automatically run eslint checks prior to executing tests.
 - [wopee.wdio](https://github.com/autonomous-testing/wopee.wdio) - Visual regression testing service by Wopee.io with autonomous test maintenance and AI-powered healing.
 - [tracelane](https://github.com/Cubenest/rrweb-stack) - Records failed end-to-end tests as self-contained, offline-replayable HTML reports with session replay, console and failed-network panels. No backend.
+- [TestMu AI SmartUI](https://github.com/LambdaTest/lambdatest-js-sdk) - Visual regression testing that captures snapshots during tests with `@lambdatest/wdio-driver` and compares them across builds on TestMu AI (formerly LambdaTest).
 
 ### Reporters
 
